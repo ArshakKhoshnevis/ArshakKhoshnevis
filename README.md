@@ -3,7 +3,7 @@
 CS student building systems that span software, electronics, and mechanical design.
 
 ## About me
-- 🎓 BSc Computer Science student at Kharazmi University, Tehran
+- 🎓 BSc Computer Science student at Kharazmi University
 - 🤖 Robotics competitor — 1st place (All-Round) and 1st place (Mission Impossible United) at the FIRA Cup, plus top placements at RoboCup Rescue Line
 - 🔧 I like building full systems: firmware, custom PCBs, enclosures, and the software that ties them together
 - 🧭 Currently exploring graduate studies in robotics
